@@ -11,7 +11,7 @@
             attaches: {
                 class: AttachesTool,
                 config: {
-                endpoint: 'http://185.75.194.239:8080/file/tourinform/new',
+                endpoint: 'https://visitbaja.zick.hu/file/tourinform/new',
                 types: "application/pdf",
                 additionalRequestHeaders:{
                     "Authorization":"JWT " + $jwt
