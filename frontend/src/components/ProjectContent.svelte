@@ -83,6 +83,14 @@
         sajátos modern és kortárs művészeti értékeik bemutatása, kiállítások,
         kiadványok, kulturális rendezvények, múzeumpedagógiai programok által.
     </p>
+    <h4>Ajánlattételi Dokumentumok:</h4>
+    <p><a href="https://visitbaja.zick.hu/media/Ajánlattételi Felhívás_buszos utaztatás.pdf" target="_blank"><i class="bi bi-filetype-pdf"/>FELHÍVÁS - Ajánlattétel buszos utaztatásra</a></p>
+    <p><a href="https://visitbaja.zick.hu/media/Ajánlattételi Felhívás_média tanulmányút.pdf" target="_blank"><i class="bi bi-filetype-pdf"/>FELHÍVÁS - Ajánlattétel média tanulmányútra</a></p>
+    <p><a href="https://visitbaja.zick.hu/media/Ajánlattételi Felhívás nyomda és ajándék.pdf" target="_blank"><i class="bi bi-filetype-pdf"/>FELHÍVÁS - Ajánlattétel nyomdai termékekre és ajándékokra</a></p>
+    <p><a href="https://visitbaja.zick.hu/media/Ajánlattételi Felhívás_egyéb eszközök.pdf" target="_blank"><i class="bi bi-filetype-pdf"/>FELHÍVÁS - Ajánlattétel egyéb eszközökre</a></p>
+    <p><a href="https://visitbaja.zick.hu/media/Ajánlattételi Felhívás_informatikai eszközök.pdf" target="_blank"><i class="bi bi-filetype-pdf"/>FELHÍVÁS - Ajánlattétel informatikai eszközökre</a></p>
+    <p><a href="https://visitbaja.zick.hu/media/Ajánlattételi Felhívás_szállás és étkezés biztosítása.pdf" target="_blank"><i class="bi bi-filetype-pdf"/>FELHÍVÁS - Ajánlattétel szállás biztosítására</a></p>
+    <p><a href="https://visitbaja.zick.hu/media/Ajánlattételi Felhívás_látványfőzés.pdf" target="_blank"><i class="bi bi-filetype-pdf"/>FELHÍVÁS - Ajánlattétel látványfőzésre</a></p>
     <hr />
     <!--EN-->
     <h3>
@@ -195,6 +203,8 @@
         <li><span>Email:</span> <a href="mailto:pasztoremilia@tolna.net">pasztoremilia@tolna.net</a></li>
         <li><span>Telefoni:</span> <a href="tel:+36302070057">+36 30 207 0057</a></li>
     </ul>
+
+
 </main>
 
 <style lang="sass">
